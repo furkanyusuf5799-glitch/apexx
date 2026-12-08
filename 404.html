@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0; url=/APEXX/Apex/index.html">
+    <title>Sayfa bulunamadı | APEX</title>
+    <script>
+        const pathParts = window.location.pathname.split("/").filter(Boolean);
+        const repoIndex = pathParts.indexOf("APEXX");
+        const basePath = repoIndex >= 0
+            ? "/" + pathParts.slice(0, repoIndex + 1).join("/")
+            : "";
+        window.location.replace(basePath + "/Apex/index.html");
+    </script>
+</head>
+<body>
+    <p><a href="/APEXX/Apex/index.html">Ana sayfaya dön</a></p>
+</body>
+</html>
