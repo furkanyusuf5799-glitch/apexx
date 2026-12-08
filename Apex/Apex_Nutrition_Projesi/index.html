@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX | Türkiye'nin Performans ve Sporcu Gıdası Markası</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23e63946'/><text x='50%25' y='68%25' font-size='55' font-weight='bold' fill='white' text-anchor='middle'>A</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <span><i class="fa-solid fa-truck-fast"></i> 1000 TL VE ÜZERİ SİPARİŞLERDE ÜCRETSİZ KARGO</span>
+            <span class="hide-mobile"><i class="fa-solid fa-flask-vial"></i> %100 ORİJİNAL HAMMADDE &amp; LAB TESTLİ ÜRÜNLER</span>
+            <span><i class="fa-solid fa-bolt"></i> SAAT 16:00'A KADAR AYNI GÜN KARGO</span>
+        </div>
+    </div>
+
+    <header class="main-header" id="mainHeader">
+        <div class="container header-top-row">
+            <a href="index.html" class="brand-logo" id="resetHomeBtn">
+                <span class="logo-mark">A</span>
+                <span class="logo-text">APEX<small>SPORCU GIDALARI</small></span>
+            </a>
+
+            <div class="search-wrapper">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Bir şeyler ara... (örn: Protein, Kreatin, Smash)"
+                        autocomplete="off"
+                    >
+                    <button type="button" class="clear-search-btn" id="clearSearchBtn" title="Aramayı Temizle">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="search-dropdown" id="searchDropdown"></div>
+            </div>
+
+            <div class="header-actions-group">
+                <button type="button" class="header-pill-btn" id="langToggleBtn" aria-label="Dil Değiştir">
+                    <i class="fa-solid fa-globe"></i> <span id="langBtnText">TR / EN</span>
+                </button>
+
+                <button type="button" class="header-pill-btn" id="themeToggleBtn" aria-label="Tema Değiştir">
+                    <i class="fa-solid fa-sun"></i> <span id="themeBtnText">Açık Tema</span>
+                </button>
+
+                <button type="button" class="header-pill-btn" id="openAccountBtn" title="Kullanıcı Hesabım">
+                    <i class="fa-regular fa-user"></i> <span id="headerUserLabel">Hesabım</span>
+                </button>
+
+                <button type="button" class="header-cart-pill" id="openCartBtn" title="Sepetim ve Ödeme">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span>Sepetim</span>
+                    <span class="cart-count-circle" id="cartBadge">0</span>
+                    <span class="cart-divider">|</span>
+                    <strong id="headerCartTotal">0,00 ₺</strong>
+                </button>
+            </div>
+        </div>
+
+        <div class="header-bottom-row">
+            <div class="container header-nav-flex">
+                <nav class="site-nav-links" aria-label="Ana menü">
+                    <a href="index.html" class="active" aria-current="page">Ana Sayfa</a>
+                    <a href="hakkinda.html">Hakkında</a>
+                    <a href="iletisim.html">İletişim</a>
+                    <a href="kategori-tumu.html">Kategoriler Sayfası</a>
+                </nav>
+
+                <div class="cert-status">
+                    <span class="status-dot"></span>
+                    <span>GMP &amp; ISO 22000 Onaylı Üretim</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <aside class="category-drawer" id="categoryDrawer" aria-hidden="true">
+        <div class="drawer-header">
+            <div class="drawer-brand">
+                <span class="logo-mark small">A</span>
+                <span>APEX MENÜ</span>
+            </div>
+            <button type="button" class="close-drawer-btn" id="closeDrawerBtn" aria-label="Menüyü Kapat">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <div class="drawer-body">
+            <p class="drawer-subtitle">KATEGORİ SEÇİN</p>
+            <ul class="category-list" id="categoryList">
+                <li><button type="button" class="cat-item highlight-camp" data-category="Kampanyalar"><span><i class="fa-solid fa-fire"></i> Kampanyalar</span><span class="cat-tag">FIRSAT</span></button></li>
+                <li><button type="button" class="cat-item active" data-category="Tümü"><span><i class="fa-solid fa-border-all"></i> Tüm Ürünler</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Kreatin"><span><i class="fa-solid fa-bolt"></i> Kreatin</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Protein"><span><i class="fa-solid fa-dumbbell"></i> Protein</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Pre-Workout"><span><i class="fa-solid fa-gauge-high"></i> Pre-Workout</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Vitaminler"><span><i class="fa-solid fa-capsules"></i> Vitaminler</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Amino Asit"><span><i class="fa-solid fa-dna"></i> Amino Asit</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Kilo ve Hacim"><span><i class="fa-solid fa-weight-hanging"></i> Kilo ve Hacim</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Yağ Yakımı ve Kilo Vermek"><span><i class="fa-solid fa-fire-flame-curved"></i> Yağ Yakımı ve Kilo Vermek</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Kapsül ve Tabletler"><span><i class="fa-solid fa-tablets"></i> Kapsül ve Tabletler</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Atıştırmalık"><span><i class="fa-solid fa-cookie-bite"></i> Atıştırmalık</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Spor Aksesuarları"><span><i class="fa-solid fa-bottle-water"></i> Spor Aksesuarları</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Giyim"><span><i class="fa-solid fa-shirt"></i> Giyim</span><i class="fa-solid fa-chevron-right"></i></button></li>
+                <li><button type="button" class="cat-item" data-category="Mikrogıdalar"><span><i class="fa-solid fa-leaf"></i> Mikrogıdalar</span><i class="fa-solid fa-chevron-right"></i></button></li>
+            </ul>
+        </div>
+    </aside>
+
+    <section class="hero-section" id="heroSection">
+        <div class="hero-bg">
+            <img src="img/hero_banner.jpg" alt="APEX Performans Serisi">
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="hero-badge">YENİ NESİL SPORCU BESLENMESİ</span>
+            <h1>MAKSİMUM GÜÇ.<br><span class="text-accent">SIFIR BAHANE.</span></h1>
+            <p>Alman hammadde standartları, klinik dozajlı içerikler ve üstün aroma teknolojisiyle antrenman performansını zirveye taşı.</p>
+            <div class="hero-buttons">
+                <a href="#productsSection" class="btn btn-primary" onclick="filterByCategory('Tümü')">
+                    ÜRÜNLERİ KEŞFET <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#collectionsSection" class="btn btn-outline">
+                    KOLEKSİYONLARI İNCELE
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-box"><strong>%100</strong><span>Saf Hammadde</span></div>
+                <div class="stat-box"><strong>45+</strong><span>Özel Formülasyon</span></div>
+                <div class="stat-box"><strong>250K+</strong><span>Mutlu Sporcu</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="quick-cats-bar">
+        <div class="container">
+            <div class="quick-cats-scroll" id="quickCatsBar">
+                <button type="button" class="pill-btn active" data-category="Tümü">Tüm Ürünler</button>
+                <button type="button" class="pill-btn" data-category="Kampanyalar">🔥 Kampanyalar</button>
+                <button type="button" class="pill-btn" data-category="Protein">Protein</button>
+                <button type="button" class="pill-btn" data-category="Kreatin">Kreatin</button>
+                <button type="button" class="pill-btn" data-category="Pre-Workout">Pre-Workout</button>
+                <button type="button" class="pill-btn" data-category="Amino Asit">Amino Asit</button>
+                <button type="button" class="pill-btn" data-category="Kilo ve Hacim">Kilo ve Hacim</button>
+                <button type="button" class="pill-btn" data-category="Yağ Yakımı ve Kilo Vermek">Yağ Yakımı</button>
+                <button type="button" class="pill-btn" data-category="Vitaminler">Vitaminler</button>
+                <button type="button" class="pill-btn" data-category="Atıştırmalık">Atıştırmalık</button>
+                <button type="button" class="pill-btn" data-category="Spor Aksesuarları">Aksesuarlar</button>
+                <button type="button" class="pill-btn" data-category="Giyim">Giyim</button>
+            </div>
+        </div>
+    </section>
+
+    <main class="products-section" id="productsSection">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag">APEX KATALOG</span>
+                    <h2 id="currentCategoryTitle">TÜM ÜRÜNLER</h2>
+                </div>
+                <div class="catalog-controls">
+                    <span class="result-count" id="resultCount">30 ürün listeleniyor</span>
+                    <select id="sortSelect" class="sort-select" aria-label="Sıralama">
+                        <option value="featured">Öne Çıkanlar</option>
+                        <option value="price-asc">Fiyat: Düşükten Yükseğe</option>
+                        <option value="price-desc">Fiyat: Yüksekten Düşüğe</option>
+                        <option value="rating">En Yüksek Puan</option>
+                    </select>
+                </div>
+            </div>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </main>
+
+    <section class="collections-section" id="collectionsSection">
+        <div class="container">
+            <div class="section-header center-header">
+                <span class="section-tag">HEDEFİNE GÖRE SEÇ</span>
+                <h2>APEX KOLEKSİYONLARINI KEŞFET</h2>
+                <p>İster kas kütlesi inşa et, ister definasyon dönemine gir. Hedefine özel bilimsel kürleri incele.</p>
+            </div>
+
+            <div class="collections-grid">
+                <div class="collection-card">
+                    <img src="img/col_strength.jpg" alt="Güç ve Hipertrofi Koleksiyonu">
+                    <div class="collection-overlay">
+                        <span class="col-badge">EN ÇOK TERCİH EDİLEN</span>
+                        <h3>GÜÇ &amp; HİPERTROFİ SERİSİ</h3>
+                        <p>Saf mikronize kreatin ve yüksek biyoyararlanımlı izole whey protein ile maksimum kas onarımı.</p>
+                        <button type="button" class="btn btn-primary btn-sm" onclick="filterByCategory('Protein')">
+                            SERİYİ İNCELE <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="collection-card">
+                    <img src="img/col_pump.jpg" alt="Pre-Workout ve Pump Koleksiyonu">
+                    <div class="collection-overlay">
+                        <span class="col-badge">PATLAYICI ENERJİ</span>
+                        <h3>PRE-WORKOUT &amp; FOCUS</h3>
+                        <p>Sitrülin malat, beta-alanin ve kafein sinerjisiyle antrenman boyunca damarlanma ve odak.</p>
+                        <button type="button" class="btn btn-primary btn-sm" onclick="filterByCategory('Pre-Workout')">
+                            SERİYİ İNCELE <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-flask"></i></div>
+                    <h4>Klinik Dozaj Garantisi</h4>
+                    <p>Etikette yazan her miligram, bağımsız laboratuvar analizleriyle doğrulanmış aktif bileşenlerden oluşur.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                    <h4>GMP &amp; ISO 22000 Sertifikalı</h4>
+                    <p>Uluslararası gıda güvenliği standartlarında, çapraz bulaşma riski olmadan hijyenik tesislerde üretilir.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+                    <h4>Üstün Çözünürlük &amp; Aroma</h4>
+                    <p>Topaklanma yapmayan mikro-filtrasyon teknolojisi ve yapay tat bırakmayan gurme aroma profilleri.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h4>Ücretsiz Supplement Danışmanlığı</h4>
+                    <p>Antrenman geçmişine ve hedeflerine en uygun kombinasyonu uzman ekibimizle birlikte oluştur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer" id="joinUsFooter">
+        <div class="join-us-banner">
+            <div class="container join-us-grid">
+                <div class="join-text">
+                    <span class="section-tag">APEX CLUB</span>
+                    <h2>BİZE KATIL, İLK SİPARİŞİNDE <span class="text-accent">%15 İNDİRİM</span> KAZAN!</h2>
+                    <p>Yeni çıkan formüller, sınırlı üretim aromalar, antrenman rehberleri ve üyelere özel kampanyalardan ilk senin haberin olsun.</p>
+                </div>
+                <form class="join-form" id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="E-posta adresini gir..." required>
+                    <button type="submit" class="btn btn-primary">BİZE KATIL</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-links-area">
+            <div class="container footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="brand-logo footer-logo">
+                        <span class="logo-mark">A</span>
+                        <span class="logo-text">APEX<small>SPORCU GIDALARI</small></span>
+                    </a>
+                    <p class="footer-desc">
+                        Bilim ve sporun kesişim noktasında doğan APEX Nutrition, amatörden profesyonele tüm sporcuların potansiyelini açığa çıkarmak için çalışır.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>SAYFALAR</h4>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="hakkinda.html">Hakkında</a></li>
+                        <li><a href="iletisim.html">İletişim</a></li>
+                        <li><a href="kategori-tumu.html">Kategoriler Sayfası</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>POPÜLER KATEGORİLER</h4>
+                    <ul>
+                        <li><a href="#productsSection" onclick="filterByCategory('Protein')">Whey &amp; İzole Proteinler</a></li>
+                        <li><a href="#productsSection" onclick="filterByCategory('Kreatin')">Kreatin Monohidrat</a></li>
+                        <li><a href="#productsSection" onclick="filterByCategory('Pre-Workout')">Pre-Workout &amp; Pump</a></li>
+                        <li><a href="#productsSection" onclick="filterByCategory('Amino Asit')">BCAA &amp; EAA Amino Asit</a></li>
+                        <li><a href="#productsSection" onclick="filterByCategory('Kampanyalar')">Avantajlı Kombinasyonlar</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>SÖZLEŞMELER &amp; YASAL</h4>
+                    <ul>
+                        <li><a href="#" onclick="openLegalModal('uyelik'); return false;">Üyelik Sözleşmesi</a></li>
+                        <li><a href="#" onclick="openLegalModal('mesafeli'); return false;">Mesafeli Satış Sözleşmesi</a></li>
+                        <li><a href="#" onclick="openLegalModal('kvkk'); return false;">KVKK ve Gizlilik Politikası</a></li>
+                        <li><a href="#" onclick="openLegalModal('iade'); return false;">İptal ve İade Koşulları</a></li>
+                        <li><a href="#" onclick="openLegalModal('cerez'); return false;">Çerez Politikası</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 APEX Sporcu Gıdaları A.Ş. Tüm Hakları Saklıdır.</p>
+                <div class="payment-badges">
+                    <span><i class="fa-brands fa-cc-visa"></i> VISA</span>
+                    <span><i class="fa-brands fa-cc-mastercard"></i> MASTERCARD</span>
+                    <span><i class="fa-solid fa-lock"></i> 256-BIT SSL GÜVENLİ ÖDEME</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-whatsapp-bar" id="bottomWhatsappBar">
+            <div class="container bottom-whatsapp-inner">
+                <a href="https://wa.me/905550000000?text=Merhaba%20APEX%20destek%20ekibi,%20ürünler%20hakkında%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="whatsapp-support-btn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <strong>WhatsApp Destek Hattı</strong>
+                        <small>Uzman Diyetisyen &amp; Sipariş Desteği</small>
+                    </div>
+                </a>
+
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <aside class="side-panel" id="cartPanel" aria-hidden="true">
+        <div class="panel-header">
+            <h3><i class="fa-solid fa-bag-shopping"></i> SEPETİM (<span id="panelCartCount">0</span>)</h3>
+            <button type="button" class="close-panel-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="shipping-progress">
+            <p id="shippingText">Ücretsiz kargo için <strong>1000,00 ₺</strong> daha ürün ekleyin!</p>
+            <div class="progress-track">
+                <div class="progress-fill" id="shippingFill" style="width: 0%;"></div>
+            </div>
+        </div>
+        <div class="panel-body" id="cartItemsContainer"></div>
+        <div class="panel-footer" id="cartFooter">
+            <div class="promo-row">
+                <input type="text" id="cartPromoInput" placeholder="İndirim kodu (örn: APEX10)">
+                <button type="button" class="btn btn-outline btn-sm" id="applyCartPromoBtn">Uygula</button>
+            </div>
+            <div class="summary-row"><span>Ara Toplam</span><span id="cartSubtotal">0,00 ₺</span></div>
+            <div class="summary-row" id="cartDiscountRow" style="display:none;color:#22c55e;"><span>İndirim</span><span id="cartDiscountAmount">-0,00 ₺</span></div>
+            <div class="summary-row"><span>Kargo Ücreti</span><span id="cartShipping">49,90 ₺</span></div>
+            <div class="summary-row total"><span>GENEL TOPLAM</span><span id="cartGrandTotal">0,00 ₺</span></div>
+            <button type="button" class="btn btn-primary btn-block" id="proceedCheckoutBtn">
+                ÖDEMEYE GEÇ <i class="fa-solid fa-lock"></i>
+            </button>
+        </div>
+    </aside>
+
+    <div class="modal-backdrop" id="checkoutModal">
+        <div class="modal-box modal-lg">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-credit-card"></i> SİPARİŞ VE GÜVENLİ ÖDEME</h3>
+                <button type="button" class="close-modal-btn" onclick="closeModal('checkoutModal')"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <form id="checkoutForm" class="modal-form">
+                <div class="checkout-box">
+                    <span class="checkout-box-title">Sepet Özeti</span>
+                    <div class="checkout-summary-items" id="checkoutCartSummary"></div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group"><label>Ad Soyad</label><input type="text" required placeholder="Adınız Soyadınız"></div>
+                    <div class="form-group"><label>Telefon</label><input type="tel" required placeholder="05XX XXX XX XX"></div>
+                </div>
+                <div class="form-group"><label>Teslimat Adresi</label><input type="text" required placeholder="Mahalle, Sokak, No, İlçe / İl"></div>
+                <div class="checkout-total-bar"><span>Ödenecek Tutar:</span><strong id="checkoutModalTotal">0,00 ₺</strong></div>
+                <button type="submit" class="btn btn-primary btn-block">SİPARİŞİ ONAYLA VE ÖDE</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal-backdrop" id="accountModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3><i class="fa-regular fa-user"></i> APEX KULLANICI HESABI</h3>
+                <button type="button" class="close-modal-btn" onclick="closeModal('accountModal')"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="authFormsView">
+                <div class="auth-tabs">
+                    <button type="button" class="auth-tab active" id="tabLogin" onclick="switchAuthTab('login')">Giriş Yap</button>
+                    <button type="button" class="auth-tab" id="tabRegister" onclick="switchAuthTab('register')">Üye Ol</button>
+                </div>
+                <form id="loginForm" class="modal-form">
+                    <div class="form-group"><label>E-posta Adresi</label><input type="email" id="loginEmail" required placeholder="sporcu@apexnutrition.com"></div>
+                    <div class="form-group"><label>Şifre</label><input type="password" id="loginPassword" required placeholder="••••••••"></div>
+                    <button type="submit" class="btn btn-primary btn-block">GİRİŞ YAP</button>
+                </form>
+                <form id="registerForm" class="modal-form" style="display: none;">
+                    <div class="form-group"><label>Ad Soyad</label><input type="text" id="regName" required placeholder="Adınız Soyadınız"></div>
+                    <div class="form-group"><label>E-posta Adresi</label><input type="email" id="regEmail" required placeholder="ornek@mail.com"></div>
+                    <div class="form-group"><label>Şifre Oluştur</label><input type="password" id="regPassword" required placeholder="En az 6 karakter"></div>
+                    <button type="submit" class="btn btn-primary btn-block">HESAP OLUŞTUR</button>
+                </form>
+            </div>
+            <div id="userProfileView" style="display: none;" class="profile-summary">
+                <div class="profile-avatar"><i class="fa-solid fa-user-check"></i></div>
+                <h4 id="profileNameDisplay">Kullanıcı</h4>
+                <p id="profileEmailDisplay">mail@ornek.com</p>
+                <div class="profile-badges">
+                    <span><i class="fa-solid fa-medal"></i> APEX Club Üyesi</span>
+                    <span><i class="fa-solid fa-coins"></i> 250 Puan</span>
+                </div>
+                <button type="button" class="btn btn-outline btn-block" onclick="logoutUser()">ÇIKIŞ YAP</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-backdrop" id="productDetailModal">
+        <div class="modal-box modal-lg">
+            <button type="button" class="close-modal-btn floating-close" onclick="closeModal('productDetailModal')"><i class="fa-solid fa-xmark"></i></button>
+            <div id="productDetailContent"></div>
+        </div>
+    </div>
+
+    <div class="modal-backdrop" id="legalModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3 id="legalModalTitle">Bilgilendirme</h3>
+                <button type="button" class="close-modal-btn" onclick="closeModal('legalModal')"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div id="legalModalBody" class="legal-content"></div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="js/dogrulama.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr" data-category-key="Protein">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Protein | APEX Nutrition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container page-header">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-mark">A</span>
+                <span class="logo-text">APEX<small>NUTRITION</small></span>
+            </a>
+            <div class="utility-toggles">
+                <button type="button" class="util-pill-btn" id="themeToggleBtn" aria-label="Tema Değiştir">
+                    <i class="fa-solid fa-sun"></i> <span id="themeBtnText">Açık Tema</span>
+                </button>
+                <button type="button" class="util-pill-btn" id="langToggleBtn" aria-label="Dil Değiştir">
+                    <i class="fa-solid fa-globe"></i> <span id="langBtnText">EN</span>
+                </button>
+                <a href="index.html" class="back-link" data-tr="Mağazaya Dön" data-en="Back to Store">Mağazaya Dön</a>
+            </div>
+        </div>
+    </header>
+    <nav class="site-nav" aria-label="Ana menü">
+        <div class="container site-nav-inner">
+            <a href="index.html" data-tr="Ana Sayfa" data-en="Home">Ana Sayfa</a><a href="kategori-tumu.html" data-tr="Kategoriler" data-en="Categories">Kategoriler</a><a href="urun-high-pro-whey-protein.html" data-tr="Örnek Ürün Sayfası" data-en="Sample Product Page">Örnek Ürün Sayfası</a><a href="hakkinda.html" data-tr="Hakkında" data-en="About">Hakkında</a><a href="iletisim.html" data-tr="İletişim" data-en="Contact">İletişim</a>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-tag" data-tr="APEX KATEGORİ SAYFASI" data-en="APEX CATEGORY PAGE">APEX KATEGORİ SAYFASI</span>
+            <h1 data-tr="PROTEIN" data-en="PROTEIN">PROTEIN</h1>
+            <p data-tr="Kas onarımı ve gelişimi için yüksek protein oranlı Whey ve izole formüller." data-en="High-protein Whey and isolate formulas for muscle recovery and growth.">Kas onarımı ve gelişimi için yüksek protein oranlı Whey ve izole formüller.</p>
+        </div>
+    </section>
+
+    <section class="quick-cats-bar">
+        <div class="container">
+            <div class="quick-cats-scroll">
+                <a class="pill-btn " href="kategori-tumu.html" data-tr="Tüm Ürünler" data-en="All Products">Tüm Ürünler</a><a class="pill-btn " href="kategori-kampanyalar.html" data-tr="Kampanyalar" data-en="Campaigns">Kampanyalar</a><a class="pill-btn active" href="kategori-protein.html" data-tr="Protein" data-en="Protein">Protein</a><a class="pill-btn " href="kategori-kreatin.html" data-tr="Kreatin" data-en="Creatine">Kreatin</a><a class="pill-btn " href="kategori-pre-workout.html" data-tr="Pre-Workout" data-en="Pre-Workout">Pre-Workout</a><a class="pill-btn " href="kategori-amino-asit.html" data-tr="Amino Asit" data-en="Amino Acids">Amino Asit</a><a class="pill-btn " href="kategori-kilo-ve-hacim.html" data-tr="Kilo ve Hacim" data-en="Mass & Gain">Kilo ve Hacim</a><a class="pill-btn " href="kategori-yag-yakimi-ve-kilo-vermek.html" data-tr="Yağ Yakımı" data-en="Fat Loss">Yağ Yakımı</a><a class="pill-btn " href="kategori-vitaminler.html" data-tr="Vitaminler" data-en="Vitamins">Vitaminler</a><a class="pill-btn " href="kategori-kapsul-ve-tabletler.html" data-tr="Kapsül & Tablet" data-en="Capsules & Tablets">Kapsül & Tablet</a><a class="pill-btn " href="kategori-atistirmalik.html" data-tr="Atıştırmalık" data-en="Snacks">Atıştırmalık</a><a class="pill-btn " href="kategori-spor-aksesuarlari.html" data-tr="Spor Aksesuarları" data-en="Accessories">Spor Aksesuarları</a><a class="pill-btn " href="kategori-giyim.html" data-tr="Giyim" data-en="Apparel">Giyim</a><a class="pill-btn " href="kategori-mikrogidalar.html" data-tr="Mikrogıdalar" data-en="Supergreens">Mikrogıdalar</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag" data-tr="ÜRÜN LİSTESİ" data-en="PRODUCT LIST">ÜRÜN LİSTESİ</span>
+                    <h2 data-tr="PROTEIN ÜRÜNLERİ" data-en="PROTEIN PRODUCTS">PROTEIN ÜRÜNLERİ</h2>
+                </div>
+                <div class="catalog-controls">
+                    <span class="result-count" id="catResultCount"></span>
+                    <select id="catSortSelect" class="sort-select" aria-label="Sıralama">
+                        <option value="featured">Öne Çıkanlar</option>
+                        <option value="price-asc">Fiyat: Düşükten Yükseğe</option>
+                        <option value="price-desc">Fiyat: Yüksekten Düşüğe</option>
+                        <option value="rating">En Yüksek Puan</option>
+                    </select>
+                </div>
+            </div>
+            <div class="products-grid" id="categoryPageGrid"></div>
+        </div>
+    </main>
+
+    <footer class="simple-footer">
+        <div class="container">
+            <p>&copy; 2026 APEX Nutrition Sporcu Gıdaları A.Ş. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <div class="toast-container" id="toastContainer"></div>
+    <script src="js/app.js"></script>
+</body>
+</html>
